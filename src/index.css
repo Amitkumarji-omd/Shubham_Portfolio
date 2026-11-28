@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #111111;
+    color: #F5F1E8;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: rgba(255, 90, 31, 0.2);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #111111;
+    color: #F5F1E8;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Syne', system-ui, sans-serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #FF5A1F;
+    outline-offset: 2px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #303030;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FF5A1F;
+  }
+}
+
+@layer utilities {
+  .bg-stage-spotlight {
+    background: radial-gradient(
+      ellipse 80% 50% at 50% -10%,
+      rgba(255, 90, 31, 0.22) 0%,
+      rgba(255, 90, 31, 0.05) 55%,
+      transparent 80%
+    );
+  }
+
+  .bg-stage-ambient {
+    background: radial-gradient(
+      circle at 85% 30%,
+      rgba(255, 90, 31, 0.08) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 15% 70%,
+      rgba(255, 90, 31, 0.05) 0%,
+      transparent 45%
+    );
+  }
+
+  .bg-club-grid {
+    background-image:
+      linear-gradient(to right, rgba(245, 241, 232, 0.025) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(245, 241, 232, 0.025) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .text-glow-orange {
+    text-shadow: 0 0 24px rgba(255, 90, 31, 0.45);
+  }
+
+  .box-glow-orange {
+    box-shadow: 0 0 40px -10px rgba(255, 90, 31, 0.35);
+  }
+
+  .cinema-glow {
+    box-shadow: 0 20px 60px -15px rgba(0, 0, 0, 0.8), 0 0 50px -15px rgba(255, 90, 31, 0.25);
+  }
+
+  .badge-glass {
+    background: rgba(28, 28, 28, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
