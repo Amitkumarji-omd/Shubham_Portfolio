@@ -25,7 +25,7 @@ import { isSafeExternalUrl } from '../utils/url';
 
 const INTEREST_ICONS = [BookOpen, BrainCircuit, Lightbulb];
 
-export function EducationPage() {
+export function EducationPage({ embedded = false }: { embedded?: boolean } = {}) {
   const { data: portfolioData } = usePortfolioData();
   const [edu, setEdu] = useState<EducationSettings>(DEFAULT_EDUCATION_SETTINGS);
 
@@ -53,6 +53,7 @@ export function EducationPage() {
   }, [loadEducation]);
 
   useEffect(() => {
+    if (embedded) return;
     window.scrollTo({ top: 0 });
     document.title = 'Education & Teaching Journey | Shubham Pratap Verma';
 
@@ -63,7 +64,7 @@ export function EducationPage() {
         "Explore Shubham Pratap Verma's educational background, B.Com graduation, teaching experience, demo lecture, and passion for lifelong learning."
       );
     }
-  }, []);
+  }, [embedded]);
 
   const siteTitle = portfolioData?.settings?.site_title ?? DEFAULT_SITE_SETTINGS.site_title;
   const footerText = portfolioData?.settings?.footer_text ?? DEFAULT_SITE_SETTINGS.footer_text;
@@ -80,13 +81,8 @@ export function EducationPage() {
     }
   };
 
-  return (
-    <PublicLayout
-      siteTitle={siteTitle}
-      tagline={tagline}
-      footerText={footerText}
-      activeSection="education"
-    >
+  const content = (
+    <>
       {/* 1. Hero Section — Meet Shubham as an Educator */}
       <section className="relative overflow-hidden border-b border-borderSubtle bg-stage-spotlight pt-10 pb-12 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20">
         <div className="bg-club-grid pointer-events-none absolute inset-0 opacity-40" />
@@ -459,6 +455,19 @@ export function EducationPage() {
           </div>
         </section>
       ) : null}
+    </>
+  );
+
+  return embedded ? (
+    <div id="education">{content}</div>
+  ) : (
+    <PublicLayout
+      siteTitle={siteTitle}
+      tagline={tagline}
+      footerText={footerText}
+      activeSection="education"
+    >
+      {content}
     </PublicLayout>
   );
 }
