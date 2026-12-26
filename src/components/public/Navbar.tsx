@@ -12,10 +12,10 @@ export interface NavItem {
 export const PUBLIC_NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home', href: '#home' },
   { id: 'about', label: 'About', href: '#about' },
-  { id: 'education', label: 'Education', href: '#education' },
   { id: 'comedy', label: 'Comedy', href: '#comedy' },
   { id: 'experience', label: 'Experience', href: '#experience' },
   { id: 'shows', label: 'Shows', href: '#shows' },
+  { id: 'education', label: 'Education', href: '#education' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
