@@ -6,6 +6,7 @@ import { VideoGallerySection } from '../components/public/VideoGallerySection';
 import { ExperienceTimeline } from '../components/public/ExperienceTimeline';
 import { UpcomingShowsSection } from '../components/public/UpcomingShowsSection';
 import { BookingSection } from '../components/public/BookingSection';
+import { EducationSection } from '../components/public/EducationSection';
 import { PUBLIC_NAV_ITEMS } from '../components/public/Navbar';
 import {
   PortfolioEmptyState,
@@ -107,6 +108,7 @@ export function HomePage() {
       <VideoGallerySection videos={data.videos} />
       <ExperienceTimeline achievements={data.achievements} />
       <UpcomingShowsSection events={data.events} />
+      <EducationSection />
       <BookingSection
         settings={data.settings}
         socialLinks={data.socialLinks}
