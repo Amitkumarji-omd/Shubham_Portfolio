@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { ChevronRight, Menu, Mic2, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 
@@ -11,6 +12,7 @@ export interface NavItem {
 export const PUBLIC_NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home', href: '#home' },
   { id: 'about', label: 'About', href: '#about' },
+  { id: 'education', label: 'Education', href: '/education' },
   { id: 'comedy', label: 'Comedy', href: '#comedy' },
   { id: 'experience', label: 'Experience', href: '#experience' },
   { id: 'shows', label: 'Shows', href: '#shows' },
@@ -25,6 +27,8 @@ interface NavbarProps {
 }
 
 export function Navbar({ siteTitle, tagline, activeSection, onSectionClick }: NavbarProps) {
+  const navigate = useNavigate();
+  const location = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [optimisticActive, setOptimisticActive] = useState<string | null>(null);
@@ -57,11 +61,34 @@ export function Navbar({ siteTitle, tagline, activeSection, onSectionClick }: Na
 
   const handleNavClick = (href: string) => {
     setMobileOpen(false);
+    if (href.startsWith('/')) {
+      setOptimisticActive('education');
+      navigate(href);
+      return;
+    }
+
     const targetId = href.replace('#', '');
     setOptimisticActive(targetId);
     if (onSectionClick) {
       onSectionClick(targetId);
     }
+
+    if (location.pathname !== '/') {
+      navigate('/');
+      setTimeout(() => {
+        if (targetId === 'home') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        const element = document.getElementById(targetId);
+        if (element) {
+          const offsetPosition = element.getBoundingClientRect().top + window.pageYOffset - 70;
+          window.scrollTo({ top: Math.max(0, offsetPosition), behavior: 'smooth' });
+        }
+      }, 100);
+      return;
+    }
+
     if (targetId === 'home') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;

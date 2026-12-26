@@ -4,6 +4,7 @@ import {
   CalendarDays,
   ExternalLink,
   Globe,
+  GraduationCap,
   Home,
   LayoutDashboard,
   LogOut,
@@ -20,6 +21,7 @@ export type AdminTabId =
   | 'overview'
   | 'homepage'
   | 'about'
+  | 'education'
   | 'achievements'
   | 'videos'
   | 'events'
@@ -37,6 +39,7 @@ export const ADMIN_NAV_ITEMS: AdminNavItem[] = [
   { id: 'overview', label: 'Dashboard Overview', icon: LayoutDashboard },
   { id: 'homepage', label: 'Homepage', icon: Home },
   { id: 'about', label: 'About', icon: UserRound },
+  { id: 'education', label: 'Education', icon: GraduationCap },
   { id: 'achievements', label: 'Achievements', icon: Award },
   { id: 'videos', label: 'Videos', icon: Video },
   { id: 'events', label: 'Events', icon: CalendarDays },

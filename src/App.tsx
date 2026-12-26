@@ -5,6 +5,9 @@ import { AuthProvider } from './hooks/useAuth';
 import { ProtectedRoute } from './components/common/ProtectedRoute';
 import { HomePage } from './pages/HomePage';
 
+const EducationPage = lazy(() =>
+  import('./pages/EducationPage').then((m) => ({ default: m.EducationPage }))
+);
 const AdminLoginPage = lazy(() =>
   import('./pages/AdminLoginPage').then((m) => ({ default: m.AdminLoginPage }))
 );
@@ -35,6 +38,7 @@ export function App() {
           <Suspense fallback={<RouteLoadingFallback />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/education" element={<EducationPage />} />
               <Route path="/admin/login" element={<AdminLoginPage />} />
               <Route
                 path="/admin/dashboard"

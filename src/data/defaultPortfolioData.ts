@@ -1,10 +1,65 @@
 import type {
   Achievement,
+  EducationSettings,
   EventItem,
   SiteSettings,
   SocialLink,
   VideoItem,
 } from '../types/portfolio';
+
+export const DEFAULT_EDUCATION_SETTINGS: EducationSettings = {
+  id: 'seed-education-default',
+  hero_heading: 'Beyond the Stage, Into the Classroom.',
+  hero_subtitle:
+    'Learning never stops, and neither does the passion for sharing knowledge. Alongside his journey in comedy, Shubham Pratap Verma has explored teaching, learning, and discovering new ideas.',
+  teacher_image: '/images/shubham-teacher.webp',
+  qualification_title: 'Bachelor of Commerce (B.Com)',
+  qualification_status: 'Graduate',
+  qualification_description:
+    'Shubham Pratap Verma is a Bachelor of Commerce graduate with an academic foundation in commerce and business-related studies.',
+  institution_name: '',
+  graduation_year: '',
+  teaching_heading: 'One Year of Teaching Experience',
+  teaching_summary:
+    "Teaching has been an important part of Shubham's journey. With approximately one year of experience across schools and coaching centres, he has developed an interest in explaining concepts, interacting with students, and making learning more engaging.",
+  total_experience: '1 Year',
+  school_experience_details:
+    'Classroom teaching experience in schools, focusing on clear concept explanation and student engagement.',
+  coaching_experience_details:
+    'Coaching centre teaching experience, helping students understand topics in an interactive and approachable way.',
+  demo_video_url: 'https://youtu.be/dDowOHO-T44',
+  demo_video_description:
+    "A demonstration of Shubham's teaching style, classroom presence, and approach to breaking down concepts clearly.",
+  curiosity_heading: 'Always Learning. Always Exploring.',
+  curiosity_description:
+    "Education doesn't end with graduation. Shubham believes in continuously exploring new ideas, understanding emerging technologies, and expanding his knowledge. His curiosity about fields like Artificial Intelligence reflects his enthusiasm for lifelong learning.",
+  interests: [
+    {
+      title: 'Lifelong Learning',
+      description:
+        'Always curious about discovering new concepts and developing new skills.',
+    },
+    {
+      title: 'Technology & AI',
+      description:
+        'Interested in exploring Artificial Intelligence and emerging technologies.',
+    },
+    {
+      title: 'Creative Thinking',
+      description:
+        'Bringing curiosity, communication, and creativity into everyday learning.',
+    },
+  ],
+  philosophy_quote:
+    'Learning gives you knowledge. Teaching gives you the opportunity to share it.',
+  philosophy_support:
+    'From academic learning to classroom experiences and creative exploration, every experience contributes to personal growth.',
+  show_academic_section: true,
+  show_teaching_section: true,
+  show_demo_section: true,
+  show_curiosity_section: true,
+  show_philosophy_section: true,
+};
 
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   id: 'seed-settings-default',

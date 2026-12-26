@@ -109,6 +109,42 @@ export interface OwnerProfile {
   created_at?: string;
 }
 
+export interface EducationInterest {
+  title: string;
+  description: string;
+}
+
+export interface EducationSettings {
+  id: string;
+  hero_heading: string;
+  hero_subtitle: string;
+  teacher_image: string | null;
+  qualification_title: string;
+  qualification_status: string;
+  qualification_description: string;
+  institution_name: string;
+  graduation_year: string;
+  teaching_heading: string;
+  teaching_summary: string;
+  total_experience: string;
+  school_experience_details: string;
+  coaching_experience_details: string;
+  demo_video_url: string;
+  demo_video_description: string;
+  curiosity_heading: string;
+  curiosity_description: string;
+  interests: EducationInterest[];
+  philosophy_quote: string;
+  philosophy_support: string;
+  show_academic_section: boolean;
+  show_teaching_section: boolean;
+  show_demo_section: boolean;
+  show_curiosity_section: boolean;
+  show_philosophy_section: boolean;
+  created_at?: string;
+  updated_at?: string;
+}
+
 export interface PortfolioBundle {
   settings: SiteSettings | null;
   achievements: Achievement[];

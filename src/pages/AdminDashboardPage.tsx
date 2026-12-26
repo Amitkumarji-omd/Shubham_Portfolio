@@ -7,6 +7,7 @@ import type { AdminTabId } from '../components/admin/AdminSidebar';
 import { DashboardOverview } from '../components/admin/DashboardOverview';
 import { HomepageEditor } from '../components/admin/editors/HomepageEditor';
 import { AboutEditor } from '../components/admin/editors/AboutEditor';
+import { EducationEditor } from '../components/admin/editors/EducationEditor';
 import { AchievementsManager } from '../components/admin/editors/AchievementsManager';
 import { VideosManager } from '../components/admin/editors/VideosManager';
 import { EventsManager } from '../components/admin/editors/EventsManager';
@@ -85,6 +86,8 @@ export function AdminDashboardPage() {
         ) : (
           renderMissingSettingsNotice()
         );
+      case 'education':
+        return <EducationEditor />;
       case 'achievements':
         return (
           <AchievementsManager
