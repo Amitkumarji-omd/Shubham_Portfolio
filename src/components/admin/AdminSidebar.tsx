@@ -1,18 +1,10 @@
 import { Link } from 'react-router-dom';
 import {
-  Award,
-  CalendarDays,
   ExternalLink,
-  Globe,
-  GraduationCap,
-  Home,
   LayoutDashboard,
   LogOut,
   Mail,
   Mic2,
-  Share2,
-  UserRound,
-  Video,
   X,
 } from 'lucide-react';
 import type { ComponentType } from 'react';
@@ -37,15 +29,7 @@ export interface AdminNavItem {
 
 export const ADMIN_NAV_ITEMS: AdminNavItem[] = [
   { id: 'overview', label: 'Dashboard Overview', icon: LayoutDashboard },
-  { id: 'homepage', label: 'Homepage', icon: Home },
-  { id: 'about', label: 'About', icon: UserRound },
-  { id: 'education', label: 'Education', icon: GraduationCap },
-  { id: 'achievements', label: 'Achievements', icon: Award },
-  { id: 'videos', label: 'Videos', icon: Video },
-  { id: 'events', label: 'Events', icon: CalendarDays },
-  { id: 'social', label: 'Social Media', icon: Share2 },
-  { id: 'contact', label: 'Contact Settings', icon: Mail },
-  { id: 'settings', label: 'Website Settings', icon: Globe },
+  { id: 'contact', label: 'Contact & Notifications', icon: Mail },
 ];
 
 interface AdminSidebarProps {
