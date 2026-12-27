@@ -32,7 +32,7 @@ SELECT
   'Book Me for a Show',
   '#contact',
   NULL,
-  'Stand-up Comedian | Content Creator | B.Com Graduate',
+  'Stand-up Comedian | Content Creator | Educator',
   E'Shubham Pratap Verma is a stand-up comedian and content creator who finds comedy in the everyday chaos of life.\n\nWith over 30 open mic performances behind him, Shubham has been steadily building his stage experience and developing his voice as a performer.\n\nHe has performed at The Habitat and been part of a comedy lineup at The Laugh Store.\n\nCurrently performing 2–3 open mics a week, he continues to write, experiment, meet fellow comedians, and discover what makes an audience laugh.\n\nHis comedy style is versatile, evolving, and driven by his own observations of life.',
   'Mixed & observational — steadily shaping his signature voice.',
   NULL,

@@ -61,7 +61,7 @@ export function EducationPage({ embedded = false }: { embedded?: boolean } = {})
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        "Explore Shubham Pratap Verma's educational background, B.Com graduation, teaching experience, demo lecture, and passion for lifelong learning."
+        "Explore Shubham Pratap Verma's educator profile, teaching experience, demo lecture, and passion for lifelong learning."
       );
     }
   }, [embedded]);

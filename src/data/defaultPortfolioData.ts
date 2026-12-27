@@ -13,10 +13,10 @@ export const DEFAULT_EDUCATION_SETTINGS: EducationSettings = {
   hero_subtitle:
     'Learning never stops, and neither does the passion for sharing knowledge. Alongside his journey in comedy, Shubham Pratap Verma has explored teaching, learning, and discovering new ideas.',
   teacher_image: '/images/shubham-teacher.webp',
-  qualification_title: 'Bachelor of Commerce (B.Com)',
+  qualification_title: 'Educator',
   qualification_status: 'Graduate',
   qualification_description:
-    'Shubham Pratap Verma is a Bachelor of Commerce graduate with an academic foundation in commerce and business-related studies.',
+    'Shubham Pratap Verma is an educator with a passion for teaching, learning, and helping students grow.',
   institution_name: '',
   graduation_year: '',
   teaching_heading: 'One Year of Teaching Experience',
@@ -72,7 +72,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   hero_cta_secondary_text: 'Book Me for a Show',
   hero_cta_secondary_link: '#contact',
   hero_image: '/images/shubham-hero.jpg',
-  about_intro: 'Stand-up Comedian | Content Creator | B.Com Graduate',
+  about_intro: 'Stand-up Comedian | Content Creator | Educator',
   about_text: `Shubham Pratap Verma is a stand-up comedian and content creator who finds comedy in the everyday chaos of life.
 
 With over 30 open mic performances behind him, Shubham has been steadily building his stage experience and developing his voice as a performer.

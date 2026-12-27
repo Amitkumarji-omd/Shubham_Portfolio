@@ -74,7 +74,7 @@ export function AboutSection({ settings }: AboutSectionProps) {
                       </span>
                     </div>
                     <p className="mt-0.5 font-display text-xs font-bold text-ivory">
-                      B.Com Graduate
+                      Educator
                     </p>
                   </div>
 
